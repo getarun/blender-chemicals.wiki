@@ -1,1 +1,1 @@
-<https://github.com/getarun/blender-chemicals/tree/dev>
+<https://github.com/getarun/blender-chemicals/tree/testing>
