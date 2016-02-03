@@ -5,9 +5,7 @@ There are different approaches for different kind of problems:
 #### 1a Render with LoKiRender  
 1. Grep a bunch of computers in your office and install JAVA on them  
 [official Java-Download](https://www.java.com/de/download/) on windows  
-[OpenJDK](https://launchpad.net/ubuntu/+source/openjdk-7)  
-`sudo apt-get install openjdk-7-jre`  
- on linuxes
+`sudo apt-get install openjdk-7-jre` on linuxes  
 2. Get  a copy of LokiRender [Loci Render on Sourceforge](http://sourceforge.net/projects/loki-render/) - this neat programm splits of the single image in as many tiles you want to have
 3. On each computer call LokiRender and select "Grunt" --- these are the computing nodes used by the master
 4. On your computer, just select "Master" if you do not want to include this computer in the group of computing nodes - "Master + Grunt" renders on the master machine, too.
