@@ -4,7 +4,8 @@ There are different approaches for different kind of problems:
 ### Rendering single frames (still images - no animation)  
 #### 1a Render with LoKiRender  
 1. Grep a bunch of computers in your office and install JAVA on them.
-2. Get  a copy of LokiRender - this neat programm splits of the single image in as many tiles you want to have
+[official Java-Download](https://www.java.com/de/download/)
+2. Get  a copy of LokiRender [Loci Render on Sourceforge](http://sourceforge.net/projects/loki-render/) - this neat programm splits of the single image in as many tiles you want to have
 3. On each computer call LokiRender and select "Grunt" --- these are the computing nodes used by the master
 4. On your computer, just select "Master" if you do not want to include this computer in the group of computing nodes - "Master + Grunt" renders on the master machine, too.
 5. The output tiles are sent to the master and put together to get a complete image.
