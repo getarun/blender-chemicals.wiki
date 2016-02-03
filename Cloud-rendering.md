@@ -5,6 +5,7 @@ There are different approaches for different kind of problems:
 #### 1a Render with LoKiRender  
 1. Grep a bunch of computers in your office and install JAVA on them.  
 [official Java-Download](https://www.java.com/de/download/) on windows
+
 [OpenJDK](https://launchpad.net/ubuntu/+source/openjdk-7)  
 `sudo apt-get install openjdk-7-jre`  
  on linuxes
