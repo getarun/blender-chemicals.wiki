@@ -1,0 +1,1 @@
+To further improve render times, the Linux-Cluster of the LRZ may be utilized - further infos following!
