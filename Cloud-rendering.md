@@ -1,4 +1,6 @@
-Because most of the (more or less complex) images you render will eat a lot of CPU-time it is useful to get a lot of it.  
+Because most of the (more or less complex) images you render will eat a lot of CPU-time it is useful to get a lot of it. If you do not want to take the fast [computing-devices](http://www.lrz.de/services/compute/) from the LRZ but rather stick  to what you have, try this:
+
+Otherwise go to [render on Linux cluster](https://github.com/getarun/blender-chemicals/wiki/LRZ-Linux-Cluster)
 
 There are different approaches for different kind of problems:  
 ### Rendering single frames (still images - no animation)  
