@@ -8,9 +8,13 @@ To further improve render times, the [Linux-Cluster of the LRZ](http://www.lrz.d
 6. Copy the local data you need with scp local/file xxyyzzz@lxlogin1.lrz.de:/destination/path to the cluster
 [File system information](http://www.lrz.de/services/compute/linux-cluster/files/)
 
-#### Job management
+#### Job creation
 1. Do not perform any calculation on the login-nodes! Use batch scripts (SLURM) instead
 2. Find out which node you want to use. See a list for [specifications](http://www.lrz.de/services/compute/linux-cluster/job_processing/) to decide which node suites you best.
 3. Typical SLURM jobs look like like [these](http://www.lrz.de/services/compute/linux-cluster/batch_parallel/example_jobs/)  
-3a. [For sequential application use](http://www.lrz.de/services/compute/linux-cluster/batch_serial/example_jobs/)  
-3b. [For parallel application use](http://www.lrz.de/services/compute/linux-cluster/batch_parallel/example_jobs/)  
+3a. For [sequential](http://www.lrz.de/services/compute/linux-cluster/batch_serial/) example script [parameters](http://www.lrz.de/services/compute/linux-cluster/batch_serial/#script)
+3b. For [parallel](http://www.lrz.de/services/compute/linux-cluster/batch_parallel/) example script [parameters](http://www.lrz.de/services/compute/linux-cluster/batch_parallel/#step1)
+
+#### [Job management]()
+1. Sserial job [management](http://www.lrz.de/services/compute/linux-cluster/batch_serial/#gui)  
+'sview' lists all running jobs  
