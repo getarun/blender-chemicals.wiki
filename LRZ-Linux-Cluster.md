@@ -24,35 +24,34 @@ To further improve render times, the [Linux-Cluster of the LRZ](http://www.lrz.d
 #### Examples
 Working on mpp2 (not so over-crowded), your slurm.smd may look like this:
 
-'#!/bin/bash
-#SBATCH -o /home/hpc/t2235/ga32xan2/log-slurm.out
-#SBATCH -D /home/hpc/t2235/ga32xan2/render
+`#!/bin/bash`
+`#SBATCH -o /home/hpc/t2235/ga32xan2/log-slurm.out`
+`#SBATCH -D /home/hpc/t2235/ga32xan2/render`
 
-#SBATCH -J render-build-test
-#SBATCH --get-user-env
-#SBATCH --clusters=mpp2
-#SBATCH --cpus-per-task=20
-#SBATCH --mem=20000mb
-#SBATCH --mail-type=end
-#SBATCH --mail-user=ga32xan@mytum.de
-#SBATCH --export=NONE
-#SBATCH --time=01:00:00
+`#SBATCH -J render-build-test`
+`#SBATCH --get-user-env`
+`#SBATCH --clusters=mpp2`
+`#SBATCH --cpus-per-task=20`
+`#SBATCH --mem=20000mb`
+`#SBATCH --mail-type=end`
+`#SBATCH --mail-user=ga32xan@mytum.de`
+`#SBATCH --export=NONE`
+`#SBATCH --time=01:00:00`
 
-source /etc/profile.d/modules.sh
+`source /etc/profile.d/modules.sh`
 
-set -xv
-pwd
-export OMP_NUM_THREADS=20
-#you are now in the working directory speified in -D /../../../path, so calling blender in a parent folder is ../blender
-../blender -b ../promotion-new-linking-w-copo-scene.blend -o //render/ -x 1 -F PNG -s 1 -e 10 -t 20 -a
+`set -xv`
+`pwd`
+`export OMP_NUM_THREADS=20`
+`#you are now in the working directory speified in -D /../../../path, so calling blender in a parent folder is ../blender`
+`../blender -b ../promotion-new-linking-w-copo-scene.blend -o //render/ -x 1 -F PNG -s 1 -e 10 -t 20 -a`
 
-# OPTIONS for this command: 
-# -E [BLENDER_RENDER,CYCLES,BLENDER_GAME]
-# -x for enabling file extensions in output
-# -s for setting the start frame
-# -e -------"-------   end frame
-# -a to start render the animation ... omit if rendering single image
-# -t number of threads to use (auto if no -t option is given)
-# -F for file utput format (exr not on all systems)
-#- o // is output in same directory as blender file //render/ is in a folder render next to the blender file
-'
+`# OPTIONS for this command: `
+`# -E [BLENDER_RENDER,CYCLES,BLENDER_GAME]`
+`# -x for enabling file extensions in output`
+`# -s for setting the start frame`
+`# -e -------"-------   end frame`
+`# -a to start render the animation ... omit if rendering single image`
+`# -t number of threads to use (auto if no -t option is given)`
+`# -F for file utput format (exr not on all systems)`
+`#- o // is output in same directory as blender file //render/ is in a folder render next to the blender file`
