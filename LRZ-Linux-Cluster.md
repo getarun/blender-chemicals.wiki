@@ -23,7 +23,8 @@ To further improve render times, the [Linux-Cluster of the LRZ](http://www.lrz.d
 
 #### Examples
 Working on mpp2 (not so over-crowded), your slurm.smd may look like this:
-#!/bin/bash
+
+'#!/bin/bash
 #SBATCH -o /home/hpc/t2235/ga32xan2/log-slurm.out
 #SBATCH -D /home/hpc/t2235/ga32xan2/render
 
@@ -54,3 +55,4 @@ export OMP_NUM_THREADS=20
 # -t number of threads to use (auto if no -t option is given)
 # -F for file utput format (exr not on all systems)
 #- o // is output in same directory as blender file //render/ is in a folder render next to the blender file
+'
