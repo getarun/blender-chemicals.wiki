@@ -7,5 +7,5 @@ These are linked from external blender files. Copy those in the same direectory 
 3. Molecules are created and saved in the blender file itself (scene: origin -- Molecules) and linked _within_ the blender document
 4. For every Camera in the scene - link it to a keyframe in animation view
 5. Render Layers are as such:  
-1. Substrate (choose correct layer or link correct ones)  
-2. First thing you want to show  
+               1. Substrate (choose correct layer or link correct ones)  
+               2. First thing you want to show  
