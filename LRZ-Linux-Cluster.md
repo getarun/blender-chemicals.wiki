@@ -22,7 +22,7 @@ To further improve render times, the [Linux-Cluster of the LRZ](http://www.lrz.d
 
 
 #### Examples
-Working on mpp2 (not so over-crowded), your slurm.smd may look like this:
+Working on mpp2 (not so over-crowded), your slurm.cmd may look like this:
 
 `#!/bin/bash`  
 `#SBATCH -o /home/hpc/t2235/ga32xan2/log-slurm.out`  
