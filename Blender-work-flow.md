@@ -12,6 +12,12 @@ These are linked from external blender files. Copy those in the same direectory 
 6. Render the animation (this creates a number of frames [each frame represents a single camera] with the different render layers included when choosing .exr file format)
 7. Composite the final image :)  
 
+####Overlay rendered molecules over STM/AFM data
+1. Import your data as pixel-map (png etc) and set it as background in the scene.
+    a. Go to Top view and set background (x-y-plane). Display it only in this plane.
+2. Scale molecules (remember 1bu=1nm default) to match image (10x10 bu)
+3. Apply scaling factor to all items in scene to make them match.
+ 
 ####Deformation of Molecules:
 1. Get your molecule into blender as single atoms, first. Set ` join = False` in whatevermolecule-to-blender.py
 2. Reorient the molecule to match the coordinate system, so that it is in the x-y-plane
