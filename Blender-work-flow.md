@@ -26,8 +26,8 @@ These are linked from external blender files. Copy those in the same direectory 
 5. Mark (shift-rightclick) on the atoms (twice if you did `vdW spheres = True`
 6. Select the bone last and hit `Ctrl+P` to set the bone as parent of the atoms. Select _____ _________
 7. If there is a more chain like structure where one bone is connected to another you may  
-   a: Set the bones as parent from outer to inner ones.
-   b: Select the bone and extrude (`E`) it in edit mode.
+   a: Set the bones as parent from outer to inner ones OR  
+   b: Select the bone and extrude (`E`) it in edit mode.  
 8. Test it by rotating the bone. The atoms should behave the same.
 9. With the molecule beeing in the AM1 calculated rotation etc, select all (bones and atoms) and apply Rotation and Scale with `Ctrl+A`.
 10. When doing transformations, you can always check them in the `N`-shelf of the viewport. You can lways switch back by setting all to rotaion back to 0.
