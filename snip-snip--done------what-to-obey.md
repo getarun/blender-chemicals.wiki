@@ -11,8 +11,13 @@ ___
 2. Script files may be uploaded within blender-files, to show the output,too (Default>=Scripting-view, upper panel)  
 ___  
 ##### Render all cameras  
-###############################################################
+#!/usr/bin/env python
+# -*- coding: UTF-8 -*-
+import bpy 
 
+
+import os
+path = "./"
 def render_all_cameras(path):
 
 	scene = bpy.context.scene
@@ -22,7 +27,6 @@ def render_all_cameras(path):
 			print('Set camera %s' % ob.name )
 			file = os.path.join(path, ob.name )
 			bpy.context.scene.render.filepath = file
-			bpy.ops.render.render( write_still=True )	
-
-###############################################################
+			bpy.ops.render.render( write_still=True )
+render_all_cameras(path)
 ___  
