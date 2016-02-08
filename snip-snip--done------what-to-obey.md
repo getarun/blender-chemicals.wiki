@@ -7,6 +7,18 @@ Please be sure to refer to additional packages needed if not already in the Head
 `# -*- coding: UTF-8 -*-`  
 `import bpy`  
 ___  
-1. Simply create a new page and describe in a few words, what you have considered and how you solved issues.  
+1. Simply create a new paragraph and describe in a few words, what you have considered and how you solved issues.  
 2. Script files may be uploaded within blender-files, to show the output,too (Default>=Scripting-view, upper panel)  
 ___  
+
+##### Render all cameras
+`def render_all_cameras(path):`
+
+	`scene = bpy.context.scene`
+	`for ob in scene.objects:`
+		`if ob.type == 'CAMERA':`
+			`bpy.context.scene.camera = ob`
+			`print('Set camera %s' % ob.name )`
+			`file = os.path.join(path, ob.name )`
+			`bpy.context.scene.render.filepath = file`
+			`bpy.ops.render.render( write_still=True )	`
