@@ -11,6 +11,7 @@ ___
 2. Script files may be uploaded within blender-files, to show the output,too (Default>=Scripting-view, upper panel)  
 ___  
 ##### Render all cameras  
+[uploaded blend file](getarun.lima-city.de/blender-chemicals/render:all:cameras.blend)
 #!/usr/bin/env python
 # -*- coding: UTF-8 -*-
 import bpy 
