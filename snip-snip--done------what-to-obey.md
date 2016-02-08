@@ -12,7 +12,6 @@ ___
 ___  
 
 ##### Render all cameras
-> ###############################################################
 import os  
 def render_all_cameras(path):  
 
@@ -24,5 +23,3 @@ def render_all_cameras(path):
 			file = os.path.join(path, ob.name )
 			bpy.context.scene.render.filepath = file
 			bpy.ops.render.render( write_still = True )
-
-> ###############################################################
