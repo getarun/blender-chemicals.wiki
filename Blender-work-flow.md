@@ -10,4 +10,18 @@ These are linked from external blender files. Copy those in the same direectory 
                1.   Substrate (choose correct layer or link correct ones)  
                2-x. Things you want to show. Put each setup for an image in this render-layer configuration.
 6. Render the animation (this creates a number of frames [each frame represents a single camera] with the different render layers included when choosing .exr file format)
-7. Composite the final image :)
+7. Composite the final image :)  
+
+####Deformation of Molecules:
+1. Get your molecule into blender as single atoms, first. Set ` join = False` in whatevermolecule-to-blender.py
+2. Reorient the molecule to match the coordinate system, so that it is in the x-y-plane
+3. Create (in Object mode) bones and scale them to the correct size to act like real bones in a body
+4. For each rotating part of the molecule add an bone
+5. Mark (shift-rightclick) on the atoms (twice if you did `vdW spheres = True`
+6. Select the bone last and hit `Ctrl+P` to set the bone as parent of the atoms. Select _____ _________
+7. If there is a more chain like structure where one bone is connected to another you may  
+   a: Set the bones as parent from outer to inner ones.
+   b: Select the bone and extrude (`E`) it in edit mode.
+8. Test it by rotating the bone. The atoms should behave the same.
+9. With the molecule beeing in the AM1 calculated rotation etc, select all (bones and atoms) and apply Rotation and Scale with `Ctrl+A`.
+10. When doing transformations, you can always check them in the `N`-shelf of the viewport. You can lways switch back by setting all to rotaion back to 0.
