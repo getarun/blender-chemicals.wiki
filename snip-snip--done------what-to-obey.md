@@ -10,7 +10,6 @@ ___
 1. Simply create a new paragraph and describe in a few words, what you have considered and how you solved issues.  
 2. Script files may be uploaded within blender-files, to show the output,too (Default>=Scripting-view, upper panel)  
 ___  
-
 ##### Render all cameras
 import os  
 def render_all_cameras(path):  
@@ -22,4 +21,5 @@ def render_all_cameras(path):
 			print('Set camera %s' % ob.name )
 			file = os.path.join(path, ob.name )
 			bpy.context.scene.render.filepath = file
-			bpy.ops.render.render( write_still = True )
+			bpy.ops.render.render( write_still = True )  
+___  
