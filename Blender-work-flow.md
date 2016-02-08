@@ -25,3 +25,9 @@ These are linked from external blender files. Copy those in the same direectory 
 8. Test it by rotating the bone. The atoms should behave the same.
 9. With the molecule beeing in the AM1 calculated rotation etc, select all (bones and atoms) and apply Rotation and Scale with `Ctrl+A`.
 10. When doing transformations, you can always check them in the `N`-shelf of the viewport. You can lways switch back by setting all to rotaion back to 0.
+
+###Rendering part of the viewport
+In 3D-View one can render part of the current window by selecting it with `Ctrl+B` then hold-left-click select area. Set the viewport display to "rendered".  
+!!Warning!! This will also reset the current render setup to render only the selected area (`bor`), unselect in render properties to render whole camera view again.  
+
+### To Do: Setup shareable material-file
