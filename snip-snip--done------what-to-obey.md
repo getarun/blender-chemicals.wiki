@@ -13,8 +13,8 @@ ___
 
 ##### Render all cameras
 > ###############################################################
-import os
-def render_all_cameras(path):
+import os  
+def render_all_cameras(path):  
 
 	scene = bpy.context.scene
 	for ob in scene.objects:
