@@ -13,7 +13,7 @@ ___
 
 ##### Render all cameras
 `def render_all_cameras(path):  `  
-    `scene = bpy.context.scene  `  
+    `    scene = bpy.context.scene  `  
     `for ob in scene.objects:  `  
     `if ob.type == 'CAMERA':`  
     `bpy.context.scene.camera = ob`  
