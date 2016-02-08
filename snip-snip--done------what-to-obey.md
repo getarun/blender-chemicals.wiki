@@ -10,7 +10,7 @@ ___
 1. Simply create a new paragraph and describe in a few words, what you have considered and how you solved issues.  
 2. Script files may be uploaded within blender-files, to show the output,too (Default>=Scripting-view, upper panel)  
 ___  
-##### Render all cameras
+##### Render all cameras  
 import os  
 def render_all_cameras(path):  
 
