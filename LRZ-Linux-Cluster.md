@@ -22,8 +22,8 @@ To further improve render times, the [Linux-Cluster of the LRZ](http://www.lrz.d
 
 
 #### Examples
-See [this limits and options](http://www.lrz.de/services/compute/linux-cluster/batch_serial/limits/#limits)  
-Working on mpp2 (not so over-crowded), your slurm.cmd may look like this:
+See [this limits and options](http://www.lrz.de/services/compute/linux-cluster/batch_serial/limits/#limits) and [SBatch switches](http://www.lrz.de/services/compute/linux-cluster/batch_parallel/specifications/)  
+Working on mpp2 (50h queque atm), your slurm.cmd may look like this:
 
 `#!/bin/bash`  
 `#SBATCH -o /home/hpc/t2235/ga32xan2/log-slurm.out`  
